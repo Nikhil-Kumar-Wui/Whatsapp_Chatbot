@@ -1,0 +1,6 @@
+2025/08/20-12:15:27.053 db0 Reusing MANIFEST C:\Users\User\OneDrive\Desktop\WhatsApp-Bot\tokens\ai-agent-session\Default\Local Storage\leveldb/MANIFEST-000001
+2025/08/20-12:15:27.060 db0 Recovering log #4
+2025/08/20-12:15:27.065 db0 Reusing old log C:\Users\User\OneDrive\Desktop\WhatsApp-Bot\tokens\ai-agent-session\Default\Local Storage\leveldb/000004.log 
+2025/08/20-12:17:28.655 4710 Level-0 table #8: started
+2025/08/20-12:17:28.672 4710 Level-0 table #8: 24156 bytes OK
+2025/08/20-12:17:28.675 4710 Delete type=0 #4
